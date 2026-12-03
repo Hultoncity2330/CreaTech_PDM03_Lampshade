@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="20mm" viewBox="0 0 25 20" version="1.1">
+  <title>Rectangle 25x20 avec 2 fentes 15x0.5</title>
+  <desc>Rectangle de 25 mm par 20 mm avec deux fentes ouvertes sur le bord gauche, longueur 15 mm et largeur 0.5 mm.</desc>
+  <path fill="#000000" fill-rule="evenodd" d="
+    M 0,0
+    H 25
+    V 20
+    H 0
+    V 15.25
+    H 15
+    V 14.75
+    H 0
+    V 5.25
+    H 15
+    V 4.75
+    H 0
+    Z
+  "/>
+</svg>
